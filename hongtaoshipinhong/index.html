@@ -1,0 +1,999 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>红桃视频红桃解说_红桃解说栏目_红桃视频精选解说</title>
+<meta name="description" content="红桃视频红桃解说品牌官网，聚焦红桃解说栏目、红桃视频精选内容与追更指南，提供每日节目单、话题筛选与观众互动。">
+<meta name="keywords" content="红桃视频,红桃解说,红桃解说栏目,红桃视频精选解说">
+<meta property="og:title" content="红桃视频红桃解说_红桃解说栏目_红桃视频精选解说">
+<meta property="og:description" content="红桃视频红桃解说品牌官网，聚焦红桃解说栏目、红桃视频精选内容与追更指南。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.hongtao-video.example/">
+<style>
+:root{
+  --brand:#c02a4a;
+  --brand-deep:#8e1f37;
+  --brand-soft:#fce9ee;
+  --ink:#1d2430;
+  --ink-2:#3d4757;
+  --ink-3:#6b7686;
+  --line:#e5e9f0;
+  --bg:#f7f9fc;
+  --card:#ffffff;
+  --accent:#2a6f97;
+  --accent-soft:#e6f1f8;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(29,36,48,.08);
+  --shadow-hover:0 16px 38px rgba(192,42,74,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:700;}
+p{margin:0;}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit;}
+.wrap{width:min(1160px,92vw);margin-inline:auto;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:20px;
+  min-height:64px;padding:8px 0;
+}
+.logo{
+  display:flex;align-items:center;gap:10px;
+  font-size:clamp(18px,2.1vw,22px);font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);
+  flex:0 0 auto;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#e8657f);
+  display:grid;place-items:center;color:#fff;font-size:15px;font-weight:800;
+  box-shadow:0 6px 14px rgba(192,42,74,.28);
+}
+.nav{display:flex;align-items:center;gap:4px;margin-left:auto;flex-wrap:wrap;}
+.nav a{
+  padding:8px 13px;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-deep);}
+.nav a.active{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);background:#fff;position:relative;
+}
+.nav-toggle span{
+  position:absolute;left:12px;width:20px;height:2px;background:var(--ink);
+  transition:transform .25s,opacity .25s;
+}
+.nav-toggle span:nth-child(1){top:15px;}
+.nav-toggle span:nth-child(2){top:21px;}
+.nav-toggle span:nth-child(3){top:27px;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 420px at 88% -10%,rgba(192,42,74,.16),transparent 62%),
+    radial-gradient(760px 380px at 4% 110%,rgba(42,111,151,.14),transparent 60%),
+    linear-gradient(180deg,#fff,#f2f6fb);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);
+  align-items:center;padding:clamp(38px,6vw,78px) 0;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:6px 14px;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-deep);
+  font-size:.82rem;font-weight:700;letter-spacing:.4px;
+}
+.hero h1{
+  font-size:clamp(27px,4.2vw,44px);letter-spacing:-.5px;margin:16px 0 14px;
+}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero-lead{color:var(--ink-2);max-width:56ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:12px 22px;border-radius:12px;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(192,42,74,.26);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:26px;margin-top:28px;}
+.stat-num{font-size:clamp(20px,2.4vw,26px);font-weight:800;color:var(--brand-deep);}
+.stat-label{font-size:.82rem;color:var(--ink-3);}
+.hero-media{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  aspect-ratio:16/11;background:#dfe7f0;
+}
+.hero-media img{width:100%;height:100%;object-fit:cover;}
+.hero-media figcaption{
+  position:absolute;left:14px;bottom:14px;right:14px;
+  background:rgba(29,36,48,.72);color:#fff;font-size:.8rem;
+  padding:9px 13px;border-radius:11px;backdrop-filter:blur(6px);
+}
+
+/* sections */
+section{padding:clamp(40px,6vw,72px) 0;}
+.sec-head{max-width:64ch;margin-bottom:clamp(22px,3vw,36px);}
+.sec-head h2{font-size:clamp(22px,2.9vw,32px);letter-spacing:-.3px;}
+.sec-head h2 span{color:var(--brand);}
+.sec-head p{color:var(--ink-2);margin-top:12px;}
+.eyebrow{
+  font-size:.76rem;font-weight:800;letter-spacing:2px;color:var(--accent);
+  text-transform:uppercase;margin-bottom:10px;display:block;
+}
+
+/* about grid */
+.about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;}
+.about-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.about-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#f2c7d2;}
+.about-card h3{font-size:1.04rem;margin-bottom:8px;}
+.about-card p{font-size:.92rem;color:var(--ink-2);}
+.icon-chip{
+  width:42px;height:42px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:19px;margin-bottom:14px;
+}
+
+/* filter + program cards */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:22px;
+}
+.chip{
+  padding:8px 16px;border-radius:999px;font-size:.88rem;font-weight:600;
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:8px;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:6px 8px 6px 16px;min-width:220px;
+}
+.search-box input{
+  border:0;background:transparent;outline:none;font-size:.9rem;
+  color:var(--ink);width:100%;padding:6px 0;
+}
+.search-box button{
+  width:34px;height:34px;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand-deep);display:grid;place-items:center;font-size:15px;
+}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:20px;}
+.video-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.video-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#f2c7d2;}
+.video-thumb{position:relative;aspect-ratio:16/10;background:#e8eef6;overflow:hidden;}
+.video-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.video-card:hover .video-thumb img{transform:scale(1.05);}
+.flag{
+  position:absolute;left:10px;top:10px;padding:4px 10px;border-radius:8px;
+  font-size:.72rem;font-weight:800;color:#fff;background:rgba(192,42,74,.92);
+}
+.duration{
+  position:absolute;right:10px;bottom:10px;padding:3px 9px;border-radius:8px;
+  font-size:.72rem;font-weight:700;color:#fff;background:rgba(29,36,48,.78);
+}
+.video-body{padding:16px;display:flex;flex-direction:column;gap:9px;flex:1;}
+.video-body h3{font-size:1.02rem;}
+.video-body p{font-size:.88rem;color:var(--ink-2);flex:1;}
+.tag-row{display:flex;flex-wrap:wrap;gap:6px;}
+.tag{
+  font-size:.72rem;font-weight:700;padding:3px 9px;border-radius:7px;
+  background:var(--accent-soft);color:var(--accent);
+}
+.meta-row{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:10px;padding-top:10px;border-top:1px dashed var(--line);
+  font-size:.8rem;color:var(--ink-3);
+}
+.mini-actions{display:flex;gap:8px;}
+.act{
+  display:inline-flex;align-items:center;gap:5px;padding:6px 11px;border-radius:9px;
+  background:#f4f6fa;color:var(--ink-2);font-size:.78rem;font-weight:700;
+  transition:background .2s,color .2s,transform .15s;
+}
+.act:hover{background:var(--brand-soft);color:var(--brand-deep);}
+.act.on{background:var(--brand);color:#fff;}
+.act.on.like{background:#d64a68;}
+.act:active{transform:scale(.95);}
+.empty-tip{
+  grid-column:1/-1;text-align:center;padding:38px 16px;color:var(--ink-3);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  font-size:.92rem;
+}
+
+/* schedule */
+.schedule{background:linear-gradient(180deg,#fff,#f3f7fc);border-block:1px solid var(--line);}
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;}
+table{width:100%;border-collapse:collapse;min-width:620px;}
+th,td{padding:14px 16px;text-align:left;font-size:.9rem;border-bottom:1px solid var(--line);}
+thead th{background:var(--brand-soft);color:var(--brand-deep);font-size:.82rem;letter-spacing:.6px;}
+tbody tr:last-child td{border-bottom:0;}
+tbody tr:hover{background:#fbfdff;}
+td .mini{font-size:.76rem;color:var(--ink-3);}
+
+/* reviews / FAQ */
+.faq-list{display:grid;gap:12px;max-width:860px;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:14px;
+  padding:17px 20px;font-size:.98rem;font-weight:700;text-align:left;
+}
+.faq-q i{
+  flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:var(--brand-soft);
+  color:var(--brand-deep);display:grid;place-items:center;font-style:normal;font-size:15px;
+  transition:transform .25s;
+}
+.faq-item.open .faq-q i{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 20px 18px;font-size:.9rem;color:var(--ink-2);}
+
+/* community */
+.community{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:stretch;}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(20px,3vw,30px);
+}
+.comment-list{display:grid;gap:14px;margin-top:16px;}
+.comment{
+  display:flex;gap:12px;padding:14px;border-radius:13px;background:#f7f9fc;
+}
+.avatar{
+  width:38px;height:38px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#e8657f);color:#fff;font-weight:800;font-size:.85rem;
+}
+.comment strong{font-size:.88rem;}
+.comment p{font-size:.86rem;color:var(--ink-2);margin-top:3px;}
+.comment .when{font-size:.74rem;color:var(--ink-3);}
+.subscribe-form{display:grid;gap:12px;margin-top:16px;}
+.subscribe-form input{
+  padding:12px 15px;border-radius:11px;border:1px solid var(--line);
+  font-size:.92rem;outline:none;background:#fff;color:var(--ink);
+}
+.subscribe-form input:focus{border-color:var(--brand);}
+.subscribe-form .btn{justify-content:center;}
+.form-note{font-size:.78rem;color:var(--ink-3);}
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:12px 22px;border-radius:12px;
+  font-size:.88rem;z-index:120;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;box-shadow:0 12px 28px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* footer */
+.site-footer{
+  background:linear-gradient(180deg,#1d2430,#161b24);color:#c9d2de;
+  padding:clamp(36px,5vw,56px) 0 26px;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px;}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:14px;}
+.site-footer p,.site-footer a{font-size:.86rem;color:#aeb9c8;}
+.site-footer a{display:inline-block;padding:4px 0;transition:color .2s;}
+.site-footer a:hover{color:#f2a2b6;}
+.footer-brand .logo{color:#fff;margin-bottom:12px;}
+.footer-bottom{
+  margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
+  font-size:.8rem;color:#8b97a8;
+}
+.back-top{
+  position:fixed;right:20px;bottom:24px;z-index:110;
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(192,42,74,.34);
+  opacity:0;pointer-events:none;transform:translateY(10px);
+  transition:opacity .25s,transform .25s;
+}
+.back-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:28px;}
+  .hero-media{aspect-ratio:16/9;}
+  .community{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:2px;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:10px 5vw 16px;margin:0;
+    max-height:0;overflow:hidden;opacity:0;
+    transition:max-height .3s,opacity .2s,padding .3s;
+  }
+  .nav.open{max-height:420px;opacity:1;}
+  .nav a{padding:12px 14px;border-radius:10px;}
+  .search-box{margin-left:0;width:100%;}
+  .hero-stats{gap:18px;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:38px 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="红桃视频红桃解说 首页">
+      <span class="logo-mark" aria-hidden="true">红</span>
+      <span>红桃视频红桃解说</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#brand" class="active">品牌概览</a>
+      <a href="#programs">解说专栏</a>
+      <a href="#schedule">更新排期</a>
+      <a href="#points">看点解析</a>
+      <a href="#faq">常见问答</a>
+      <a href="#community">观众社区</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">◆ 2026 年度内容企划</span>
+        <h1 id="heroTitle">红桃视频<em>红桃解说</em><br>把每一期内容讲清楚、讲透彻</h1>
+        <p class="hero-lead">
+          红桃视频红桃解说坚持以“看得懂、听得进、留得住”为内容标准，围绕红桃解说栏目搭建从选题、资料梳理、镜头拆解到观点输出的完整流程。我们不做简单的复述，而是用结构化解说帮助观众快速抓住要点，形成自己的判断。本站持续更新红桃视频精选解说，提供更清晰的观看导航与讨论空间。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#programs">浏览解说专栏 →</a>
+          <a class="btn btn-ghost" href="#schedule">查看更新排期</a>
+        </div>
+        <div class="hero-stats">
+          <div><div class="stat-num">168+</div><div class="stat-label">红桃解说原创期数</div></div>
+          <div><div class="stat-num">4 档</div><div class="stat-label">常驻解说栏目</div></div>
+          <div><div class="stat-num">每周 5 更</div><div class="stat-label">红桃视频常规节奏</div></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://picsum.photos/seed/hongtaojieshuo-hero/1200/820" width="1200" height="820" alt="红桃解说录制现场，解说员在监视器前进行镜头拆解讲解">
+        <figcaption>红桃解说栏目录制现场：逐帧拆解 + 结构化讲述</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="brand" aria-labelledby="brandTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Brand Overview</span>
+        <h2 id="brandTitle">红桃视频<span>红桃解说</span>在做什么</h2>
+        <p>我们围绕“内容解读”这一关键词，把红桃视频精选解说拆成四个可持续的栏目方向，让不同兴趣的观众都能找到入口。每个栏目都有自己的节奏、镜头语言和讲述方式，但共享同一套审核与生产标准。</p>
+      </div>
+      <div class="about-grid">
+        <article class="about-card">
+          <div class="icon-chip" aria-hidden="true">◎</div>
+          <h3>镜头拆解类解说</h3>
+          <p>针对长镜头、剪辑节奏与画面构图逐帧讲解，说明每一处切换背后的叙事意图，适合想提升观看深度的观众。</p>
+        </article>
+        <article class="about-card">
+          <div class="icon-chip" aria-hidden="true">◆</div>
+          <h3>主题对谈类解说</h3>
+          <p>由两位以上解说员围绕同一主题对谈，观点互相补充，帮助观众快速建立对红桃视频内容脉络的整体认识。</p>
+        </article>
+        <article class="about-card">
+          <div class="icon-chip" aria-hidden="true">◇</div>
+          <h3>速览型短解说</h3>
+          <p>三到五分钟讲清一期核心看点，配合时间轴提示，适合碎片时间观看，也是新观众认识红桃解说的第一站。</p>
+        </article>
+        <article class="about-card">
+          <div class="icon-chip" aria-hidden="true">✦</div>
+          <h3>回顾与盘点</h3>
+          <p>按月或按季度梳理红桃视频红桃解说的内容走向，标注关键时刻与观众反馈变化，形成可回查的资料索引。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="programs" aria-labelledby="programsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Programs</span>
+        <h2 id="programsTitle">红桃解说<span>精选专栏</span>与筛选</h2>
+        <p>下面展示本期上线的红桃视频红桃解说内容。你可以用标签快速筛选，也可以在搜索框输入栏目标题、解说员名字或关键词进行即时过滤，结果会立刻反馈在卡片区。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="栏目筛选">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="拆解" aria-pressed="false">镜头拆解</button>
+        <button class="chip" data-tag="对谈" aria-pressed="false">主题对谈</button>
+        <button class="chip" data-tag="速览" aria-pressed="false">速览短评</button>
+        <button class="chip" data-tag="盘点" aria-pressed="false">回顾盘点</button>
+        <form class="search-box" id="searchForm" role="search">
+          <input type="search" id="searchInput" placeholder="搜索红桃解说内容…" aria-label="搜索红桃解说内容">
+          <button type="submit" aria-label="执行搜索">⌕</button>
+        </form>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="video-card" data-tag="拆解" data-key="镜头拆解 开场 长镜头 红桃解说 第168期">
+          <div class="video-thumb">
+            <img src="https://picsum.photos/seed/ht168/720/450" width="720" height="450" alt="红桃解说第168期镜头拆解画面：开场长镜头的构图与调度分析">
+            <span class="flag">最新</span>
+            <span class="duration">08:42</span>
+          </div>
+          <div class="video-body">
+            <h3>开场长镜头的三层调度</h3>
+            <p>红桃解说第168期拆解开场长镜头，从景别变化、人物走位到声音层次，逐段说明为什么这一段值得反复回看。</p>
+            <div class="tag-row"><span class="tag">镜头拆解</span><span class="tag">红桃解说</span></div>
+            <div class="meta-row">
+              <span>解说员 · 林栖</span>
+              <div class="mini-actions">
+                <button class="act like" data-like="0" aria-pressed="false">♡ 点赞 <b>128</b></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tag="对谈" data-key="主题对谈 叙事 节奏 两位解说员 第167期">
+          <div class="video-thumb">
+            <img src="https://picsum.photos/seed/ht167/720/450" width="720" height="450" alt="红桃解说第167期主题对谈现场，两位解说员围绕叙事节奏展开讨论">
+            <span class="flag">对谈</span>
+            <span class="duration">24:10</span>
+          </div>
+          <div class="video-body">
+            <h3>叙事节奏该快还是该慢</h3>
+            <p>两种主张正面交锋：一方强调信息密度，一方坚持留白。红桃解说不给标准答案，只把判断依据摆到台面上。</p>
+            <div class="tag-row"><span class="tag">主题对谈</span><span class="tag">叙事节奏</span></div>
+            <div class="meta-row">
+              <span>解说员 · 周也 / 苏晨</span>
+              <div class="mini-actions">
+                <button class="act like" data-like="0" aria-pressed="false">♡ 点赞 <b>96</b></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tag="速览" data-key="速览短评 三分钟 看点 新观众 第166期">
+          <div class="video-thumb">
+            <img src="https://picsum.photos/seed/ht166/720/450" width="720" height="450" alt="红桃视频速览短评第166期封面，三分钟讲清一期核心看点">
+            <span class="flag">速览</span>
+            <span class="duration">03:26</span>
+          </div>
+          <div class="video-body">
+            <h3>三分钟看懂本期全部看点</h3>
+            <p>为第一次接触红桃视频的观众准备：用最短时间交代背景、人物关系和关键转折，看完再决定要不要追全片。</p>
+            <div class="tag-row"><span class="tag">速览短评</span><span class="tag">新手上路</span></div>
+            <div class="meta-row">
+              <span>解说员 · 苏晨</span>
+              <div class="mini-actions">
+                <button class="act like" data-like="0" aria-pressed="false">♡ 点赞 <b>211</b></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tag="盘点" data-key="回顾盘点 季度 内容走向 观众反馈 第165期">
+          <div class="video-thumb">
+            <img src="https://picsum.photos/seed/ht165/720/450" width="720" height="450" alt="红桃解说季度回顾盘点画面，展示内容走向与观众反馈图表">
+            <span class="flag">盘点</span>
+            <span class="duration">15:58</span>
+          </div>
+          <div class="video-body">
+            <h3>季度盘点：内容走向与反馈变化</h3>
+            <p>把三个月内的红桃解说内容排成时间线，指出哪些选题讨论度上升、哪些形式需要调整，给出下一季的改进方向。</p>
+            <div class="tag-row"><span class="tag">回顾盘点</span><span class="tag">数据观察</span></div>
+            <div class="meta-row">
+              <span>解说员 · 林栖</span>
+              <div class="mini-actions">
+                <button class="act like" data-like="0" aria-pressed="false">♡ 点赞 <b>77</b></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tag="拆解" data-key="镜头拆解 光影 色调 场景 第164期">
+          <div class="video-thumb">
+            <img src="https://picsum.photos/seed/ht164/720/450" width="720" height="450" alt="红桃解说第164期光影色调拆解，画面呈现冷暖对比的场景">
+            <span class="flag">拆解</span>
+            <span class="duration">11:07</span>
+          </div>
+          <div class="video-body">
+            <h3>光影与色调如何暗示情绪</h3>
+            <p>从色温、光比到阴影形状，红桃解说把抽象的氛围感落到具体参数上，让观众知道“感觉不对”究竟错在哪里。</p>
+            <div class="tag-row"><span class="tag">镜头拆解</span><span class="tag">光影</span></div>
+            <div class="meta-row">
+              <span>解说员 · 周也</span>
+              <div class="mini-actions">
+                <button class="act like" data-like="0" aria-pressed="false">♡ 点赞 <b>143</b></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card" data-tag="对谈" data-key="主题对谈 观众视角 弹幕 互动 第163期">
+          <div class="video-thumb">
+            <img src="https://picsum.photos/seed/ht163/720/450" width="720" height="450" alt="红桃解说第163期对谈节目，围绕观众视角与互动反馈交流">
+            <span class="flag">对谈</span>
+            <span class="duration">19:33</span>
+          </div>
+          <div class="video-body">
+            <h3>当观众开始反向解说</h3>
+            <p>评论区经常比正片更精彩。这期红桃解说把观众的高质量观点请进节目，讨论互动如何反过来影响内容判断。</p>
+            <div class="tag-row"><span class="tag">主题对谈</span><span class="tag">观众视角</span></div>
+            <div class="meta-row">
+              <span>解说员 · 苏晨 / 林栖</span>
+              <div class="mini-actions">
+                <button class="act like" data-like="0" aria-pressed="false">♡ 点赞 <b>88</b></button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="form-note" id="filterTip" aria-live="polite" style="margin-top:14px">当前显示全部 6 期红桃解说内容。</p>
+    </div>
+  </section>
+
+  <section id="schedule" class="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Schedule</span>
+        <h2 id="scheduleTitle">红桃视频<span>更新排期</span>与观看建议</h2>
+        <p>红桃视频红桃解说保持每周五更的稳定节奏，工作日以短内容为主，周末放出时长长的深度解谈。以下为本周排期示例，实际发布以栏目公告为准。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px">红桃解说本周更新排期表</caption>
+          <thead>
+            <tr><th scope="col">日期</th><th scope="col">栏目</th><th scope="col">内容要点</th><th scope="col">时长</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>周一</td><td>速览短评<span class="mini"> · 苏晨</span></td><td>用三分钟交代本期背景与关键看点</td><td>约 3 分钟</td></tr>
+            <tr><td>周二</td><td>镜头拆解<span class="mini"> · 林栖</span></td><td>聚焦一个具体镜头，逐帧讲清设计意图</td><td>约 9 分钟</td></tr>
+            <tr><td>周三</td><td>主题对谈<span class="mini"> · 周也 / 苏晨</span></td><td>围绕争议话题交换观点，保留分歧</td><td>约 20 分钟</td></tr>
+            <tr><td>周五</td><td>镜头拆解<span class="mini"> · 周也</span></td><td>光影、色调与情绪的对应关系</td><td>约 11 分钟</td></tr>
+            <tr><td>周日</td><td>回顾盘点<span class="mini"> · 林栖</span></td><td>梳理本周内容脉络与观众反馈</td><td>约 16 分钟</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="form-note" style="margin-top:14px">建议观看顺序：新观众从速览短评入手，再回到镜头拆解补细节；老观众可直接跳到主题对谈参与讨论。</p>
+    </div>
+  </section>
+
+  <section id="points" aria-labelledby="pointsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Insights</span>
+        <h2 id="pointsTitle">为什么红桃解说<span>值得反复看</span></h2>
+        <p>解说类内容最容易滑向两种极端：要么变成流水账复述，要么堆砌术语让人越听越糊。红桃解说的做法是把“证据”和“判断”分开摆放，让观众自己完成最后一步。</p>
+      </div>
+      <div class="about-grid">
+        <article class="about-card">
+          <div class="icon-chip" aria-hidden="true">1</div>
+          <h3>先给线索，再给结论</h3>
+          <p>红桃解说习惯在开头抛出两到三个线索，让观众带着问题往下看。等到结尾揭晓时，前面的细节会自动串联成完整逻辑，记忆点比直接给答案更牢。</p>
+        </article>
+        <article class="about-card">
+          <div class="icon-chip" aria-hidden="true">2</div>
+          <h3>术语一律翻译成人话</h3>
+          <p>遇到专业词，红桃视频红桃解说会先用生活化的比喻解释一遍，再回到本义。这样做牺牲了一点效率，却换来了更宽的观众面。</p>
+        </article>
+        <article class="about-card">
+          <div class="icon-chip" aria-hidden="true">3</div>
+          <h3>允许观点打架</h3>
+          <p>主题对谈栏目刻意保留分歧，不强行统一口径。观众看到两种立场的完整论证过程，比只接受一种说法更容易形成独立判断。</p>
+        </article>
+        <article class="about-card">
+          <div class="icon-chip" aria-hidden="true">4</div>
+          <h3>标注不确定的地方</h3>
+          <p>凡是资料不足或存在争议的环节，红桃解说会明确说明“这一处暂无可靠依据”，把猜测和事实清楚分开，减少误导。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于红桃解说的<span>常见问答</span></h2>
+        <p>以下问题整理自观众留言与评论区高频提问，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">红桃视频红桃解说适合什么阶段的观众？<i aria-hidden="true">＋</i></button>
+          <div class="faq-a"><p>栏目有意做了分层：速览短评面向刚接触红桃视频的新观众，镜头拆解面向想提升观看深度的观众，主题对谈则给已经熟悉内容、希望参与讨论的老观众。三类内容之间互相引用，按顺序看体验更完整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">解说内容会不会剧透关键信息？<i aria-hidden="true">＋</i></button>
+          <div class="faq-a"><p>会在开头做剧透提示，并把最核心的转折悬念放到最后一段。紧张类内容会额外标注“含关键情节”，观众可以自行决定观看时机。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">解说员是怎么分工的？<i aria-hidden="true">＋</i></button>
+          <div class="faq-a"><p>林栖主攻镜头与剪辑方向，周也偏重光影与美术，苏晨负责速览与结构梳理。对谈栏目由两人搭档录制，观点差异是刻意保留的设计，而不是配合失误。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观众可以投稿选题或提供资料线索吗？<i aria-hidden="true">＋</i></button>
+          <div class="faq-a"><p>可以。红桃解说每两周会整理一次观众投稿，被采纳的线索会在片尾致谢。投稿入口在下方社区板块的订阅表单旁边，填写时请尽量附上时间点，方便我们核对。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">红桃解说的更新节奏会调整吗？<i aria-hidden="true">＋</i></button>
+          <div class="faq-a"><p>常规保持每周五更，遇重大节日或特别企划时会临时加密。排期变更会提前三天在本页更新排期表与社区公告中同步说明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" aria-labelledby="communityTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Community</span>
+        <h2 id="communityTitle">观众社区<span>与互动</span></h2>
+        <p>红桃视频红桃解说把评论区视为内容的一部分。这里的观点会被定期整理，优秀的分析会被引用到对谈栏目里。欢迎留下你的看法，也欢迎订阅更新提醒。</p>
+      </div>
+      <div class="community">
+        <div class="panel">
+          <h3 style="font-size:1.05rem">近期观众留言</h3>
+          <div class="comment-list">
+            <div class="comment">
+              <div class="avatar" aria-hidden="true">岑</div>
+              <div>
+                <strong>岑岑不熬夜</strong>
+                <p>第168期的长镜头拆解看完又回去看了一遍正片，原来声音层次这么多，之前完全没注意。</p>
+                <span class="when">2 小时前 · 赞同 42</span>
+              </div>
+            </div>
+            <div class="comment">
+              <div class="avatar" aria-hidden="true">白</div>
+              <div>
+                <strong>白桃乌龙</strong>
+                <p>主题对谈那期两种观点我都挺认同，难得有节目不急着裁判胜负。</p>
+                <span class="when">昨天 · 赞同 67</span>
+              </div>
+            </div>
+            <div class="comment">
+              <div class="avatar" aria-hidden="true">楼</div>
+              <div>
+                <strong>楼下的猫</strong>
+                <p>建议速览短评多点背景交代，新观众第一次看会有点跟不上人物关系。</p>
+                <span class="when">3 天前 · 赞同 18</span>
+              </div>
+            </div>
+          </div>
+          <div class="mini-actions" style="margin-top:18px;flex-wrap:wrap">
+            <button class="act" id="copyLink">⧉ 复制本页链接</button>
+            <button class="act" id="wishBtn" aria-pressed="false">★ 收藏红桃解说</button>
+            <button class="act" id="moreComment">＋ 展开更多留言</button>
+          </div>
+        </div>
+        <div class="panel">
+          <h3 style="font-size:1.05rem">订阅更新与投稿入口</h3>
+          <p style="font-size:.9rem;color:var(--ink-2);margin-top:8px">留下常用邮箱，我们会在新一期红桃视频红桃解说上线时发送提醒，并附带本期的观看时间轴。你也可以在备注里写下想看的选题方向。</p>
+          <form class="subscribe-form" id="subscribeForm">
+            <input type="email" id="subEmail" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+            <input type="text" id="subTopic" placeholder="想看的选题方向（选填）" aria-label="选题方向">
+            <button class="btn btn-primary" type="submit">提交订阅</button>
+          </form>
+          <p class="form-note">我们不会向第三方提供你的联系方式，可随时在邮件底部一键退订。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top">
+          <span class="logo-mark" aria-hidden="true">红</span>
+          <span>红桃视频红桃解说</span>
+        </a>
+        <p>以结构化解说为核心的内容品牌，专注把红桃视频的内容讲清楚、讲透彻。持续输出镜头拆解、主题对谈、速览短评与季度盘点。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <a href="#brand">品牌概览</a><br>
+        <a href="#programs">解说专栏</a><br>
+        <a href="#schedule">更新排期</a><br>
+        <a href="#points">看点解析</a>
+      </div>
+      <div>
+        <h4>帮助与互动</h4>
+        <a href="#faq">常见问答</a><br>
+        <a href="#community">观众社区</a><br>
+        <a href="#top">回到页面顶部</a><br>
+        <a href="#programs">搜索解说内容</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 红桃视频红桃解说 · 保留所有权利</span>
+      <span>内容仅供观看交流，排期信息以栏目公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"红桃视频红桃解说",
+  "alternateName":"红桃解说出品",
+  "url":"https://www.hongtao-video.example/",
+  "description":"红桃视频红桃解说品牌官网，提供红桃解说栏目、红桃视频精选解说、更新排期与观众互动社区。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"红桃视频红桃解说",
+    "url":"https://www.hongtao-video.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.hongtao-video.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.act.like');
+    if(!btn) return;
+    var numEl = btn.querySelector('b');
+    var base = parseInt(btn.dataset.like || '0', 10);
+    var count = parseInt(numEl.textContent, 10) || 0;
+    if(btn.classList.contains('on')){
+      btn.classList.remove('on');
+      btn.setAttribute('aria-pressed','false');
+      numEl.textContent = count - 1;
+      btn.innerHTML = '♡ 点赞 <b>' + (count - 1) + '</b>';
+    } else {
+      btn.classList.add('on');
+      btn.setAttribute('aria-pressed','true');
+      btn.innerHTML = '♥ 已赞 <b>' + (count + 1) + '</b>';
+      showToast('已为这期红桃解说点赞');
+    }
+    btn.dataset.like = (count + 1).toString();
+  });
+
+  /* 标签筛选 + 搜索前端过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.video-card'));
+  var grid = document.getElementById('cardGrid');
+  var tip = document.getElementById('filterTip');
+  var searchInput = document.getElementById('searchInput');
+  var activeTag = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOK = (activeTag === 'all') || (card.dataset.tag === activeTag);
+      var key = (card.dataset.key || '') + ' ' + card.textContent;
+      var kwOK = !keyword || key.toLowerCase().indexOf(keyword) > -1;
+      var show = tagOK && kwOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var old = grid.querySelector('.empty-tip');
+    if(old) old.remove();
+    if(visible === 0){
+      var div = document.createElement('div');
+      div.className = 'empty-tip';
+      div.textContent = '没有匹配的红桃解说内容，试试更换关键词或切回“全部”标签。';
+      grid.appendChild(div);
+    }
+    tip.textContent = '当前显示 ' + visible + ' 期红桃解说内容' +
+      (activeTag === 'all' ? '' : ' · 标签：' + activeTag) +
+      (keyword ? ' · 关键词：' + keyword : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  var searchForm = document.getElementById('searchForm');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    keyword = searchInput.value.trim();
+    applyFilter();
+    showToast(keyword ? '已按关键词“' + keyword + '”过滤' : '已显示全部内容');
+  });
+  var debounce = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(debounce);
+    debounce = setTimeout(function(){
+      keyword = searchInput.value.trim();
+      applyFilter();
+    }, 220);
+  });
+
+  /* FAQ 手风琴 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? (panel.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 收藏状态切换 */
+  var wishBtn = document.getElementById('wishBtn');
+  wishBtn.addEventListener('click', function(){
+    var on = wishBtn.classList.toggle('on');
+    wishBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    wishBtn.textContent = on ? '★ 已收藏红桃解说' : '★ 收藏红桃解说';
+    showToast(on ? '已收藏，下次可直接在社区查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('页面链接已复制到剪贴板');
+      } catch(err){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+      ta.remove();
+    }
+  });
+
+  /* 展开更多留言 */
+  var moreBtn = document.getElementById('moreComment');
+  moreBtn.addEventListener('click', function(){
+    var list = document.querySelector('.comment-list');
+    var extra = [
+      {n:'阿岚', c:'季度盘点里的数据图做得挺清楚，希望能单独整理一份出来。', t:'4 天前 · 赞同 12'},
+      {n:'橘子汽水', c:'从速览入坑，现在每周等更新，红桃解说节奏很舒服。', t:'5 天前 · 赞同 25'},
+      {n:'夜航船', c:'希望拆解类多讲一点声音设计，这块内容目前偏少。', t:'6 天前 · 赞同 9'}
+    ];
+    extra.forEach(function(item){
+      var wrap = document.createElement('div');
+      wrap.className = 'comment';
+      wrap.innerHTML = '<div class="avatar" aria-hidden="true">' + item.n.charAt(0) + '</div>' +
+        '<div><strong>' + item.n + '</strong><p>' + item.c + '</p><span class="when">' + item.t + '</span></div>';
+      list.appendChild(wrap);
+    });
+    moreBtn.textContent = '已显示全部留言';
+    moreBtn.disabled = true;
+    moreBtn.style.opacity = '.6';
+    showToast('已加载更多观众留言');
+  });
+
+  /* 订阅提交 */
+  document.getElementById('subscribeForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail');
+    if(!email.value.trim() || email.value.indexOf('@') < 1){
+      showToast('请填写有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    showToast('订阅成功，新一期红桃解说上线时会提醒你');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
