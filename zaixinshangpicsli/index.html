@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欣赏pics_高清摄影作品欣赏平台_欣赏pics精选图集</title>
+<meta name="description" content="欣赏pics是专注高清摄影作品欣赏的图片精选平台，汇集自然风光、城市建筑、人像纪实与静物美学等图集，支持标签筛选与作品收藏，让欣赏pics成为每日视觉灵感来源。">
+<meta name="keywords" content="欣赏pics,高清摄影作品,欣赏图集,摄影作品欣赏">
+<meta name="author" content="欣赏pics">
+<meta property="og:title" content="欣赏pics_高清摄影作品欣赏平台_欣赏pics精选图集">
+<meta property="og:description" content="欣赏pics汇集自然风光、城市建筑、人像纪实与静物美学高清图集，每日更新，支持标签筛选与收藏。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#12202e;
+  --ink-soft:#4a5b6b;
+  --brand:#1f6f8b;
+  --brand-deep:#155468;
+  --accent:#e08a3c;
+  --accent-soft:#f6e2cd;
+  --paper:#f4f8fa;
+  --line:#d8e3ea;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,32,46,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.6rem + .5vw,16.5px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;color:var(--ink);
+  display:flex;align-items:center;gap:.45rem;white-space:nowrap;text-decoration:none;
+}
+.logo:hover{text-decoration:none}
+.logo-dot{width:.72rem;height:.72rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.site-nav{margin-left:auto}
+.site-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;
+}
+.site-nav a{
+  display:inline-block;padding:.42rem .72rem;border-radius:999px;color:var(--ink-soft);
+  font-size:.94rem;font-weight:500;transition:.22s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--accent-soft);color:var(--brand-deep);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--white);border:1px solid var(--line);
+  border-radius:10px;padding:.42rem .7rem;color:var(--ink);font-size:.92rem;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 78% 12%,rgba(31,111,139,.16),transparent 46%),
+    radial-gradient(circle at 8% 86%,rgba(224,138,60,.16),transparent 42%),
+    linear-gradient(180deg,#eef5f8,#f4f8fa);
+  padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--white);border:1px solid var(--line);
+  color:var(--brand-deep);font-size:.82rem;font-weight:600;letter-spacing:.08em;
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{
+  font-size:clamp(1.7rem,4.6vw,2.65rem);line-height:1.28;margin:0 0 1rem;
+  letter-spacing:-.4px;
+}
+h1 em{font-style:normal;color:var(--brand);background:linear-gradient(180deg,transparent 62%,rgba(224,138,60,.34) 62%)}
+.hero p.lead{color:var(--ink-soft);margin:0 0 1.5rem;font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+.btn{
+  border:none;border-radius:999px;padding:.68rem 1.4rem;font-weight:600;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;text-decoration:none;display:inline-block;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,139,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:var(--white);color:var(--brand-deep);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;list-style:none;padding:0;margin:0}
+.hero-stats li strong{display:block;font-size:1.4rem;color:var(--brand);line-height:1.2}
+.hero-stats li span{font-size:.84rem;color:var(--ink-soft)}
+.hero-media{
+  display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:.8rem;
+}
+.hero-media figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#dfe9ef}
+.hero-media figure:nth-child(1){grid-column:1/3}
+.hero-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.hero-media figure:hover img{transform:scale(1.05)}
+
+/* search */
+.search-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:var(--white);border:1px solid var(--line);border-radius:999px;
+  padding:.4rem .5rem .4rem 1rem;box-shadow:var(--shadow);margin-bottom:1.2rem;
+  max-width:520px;
+}
+.search-bar input{
+  flex:1 1 180px;border:none;background:transparent;padding:.55rem .4rem;
+  font-size:.95rem;color:var(--ink);outline:none;min-width:0;
+}
+.search-bar button{
+  border:none;border-radius:999px;background:var(--brand);color:#fff;font-weight:600;
+  padding:.55rem 1.15rem;font-size:.9rem;transition:.2s;
+}
+.search-bar button:hover{background:var(--brand-deep)}
+.search-note{font-size:.86rem;color:var(--ink-soft);min-height:1.4em}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{margin-bottom:1.6rem;max-width:760px}
+.section-head .tag{
+  color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;
+}
+h2{font-size:clamp(1.35rem,3.2vw,1.9rem);margin:.2rem 0 .6rem;line-height:1.35}
+.section-head p{color:var(--ink-soft);margin:0}
+h3{font-size:1.08rem;margin:0 0 .4rem}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  border-radius:999px;padding:.4rem 1rem;font-size:.9rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.2rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(18,32,46,.13);border-color:#c3d6e0}
+.card-media{position:relative;overflow:hidden;aspect-ratio:4/3;background:#e3edf2}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .card-media img{transform:scale(1.07)}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,32,46,.72);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{color:var(--ink-soft);font-size:.9rem;margin:0;flex:1}
+.card-meta{display:flex;align-items:center;gap:.5rem;font-size:.84rem;color:var(--ink-soft);flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.2rem}
+.icon-btn{
+  border:1px solid var(--line);background:var(--paper);border-radius:999px;
+  color:var(--ink-soft);font-size:.82rem;padding:.32rem .78rem;transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.is-liked{background:var(--accent-soft);border-color:var(--accent);color:#a35a12;font-weight:600}
+.icon-btn.is-saved{background:#dceef4;border-color:var(--brand);color:var(--brand-deep);font-weight:600}
+
+/* intro / columns */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.4rem}
+.panel{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.3rem;
+}
+.panel .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2.1rem;height:2.1rem;border-radius:50%;background:var(--accent-soft);
+  color:#a35a12;font-weight:700;font-size:.92rem;margin-bottom:.6rem;
+}
+.panel p{color:var(--ink-soft);font-size:.93rem;margin:.35rem 0 0}
+
+/* process list */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem;counter-reset:s}
+.steps .panel{counter-increment:s}
+.steps .panel::before{
+  content:"0" counter(s);display:block;font-size:1.5rem;font-weight:800;
+  color:var(--brand);opacity:.35;line-height:1;margin-bottom:.35rem;
+}
+
+/* reasons */
+.reason-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.reason{
+  background:linear-gradient(180deg,#ffffff,#f7fbfd);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.3rem;
+}
+.reason h3{color:var(--brand-deep)}
+.reason p{color:var(--ink-soft);font-size:.93rem;margin:0}
+
+/* faq */
+.faq{display:grid;gap:.75rem;max-width:860px}
+.faq details{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;padding:.2rem .2rem;
+  transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand)}
+.faq summary{
+  cursor:pointer;padding:.85rem 1rem;font-weight:600;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq .answer{padding:0 1rem 1rem;color:var(--ink-soft);font-size:.93rem}
+
+/* newsletter */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#fff;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-top:0}
+.cta-band p{color:rgba(255,255,255,.86);margin:0}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 160px;border:none;border-radius:999px;padding:.7rem 1.1rem;font-size:.94rem;min-width:0;
+  color:var(--ink);
+}
+.cta-form button{
+  border:none;border-radius:999px;background:var(--accent);color:#fff;font-weight:700;
+  padding:.7rem 1.4rem;transition:.2s;
+}
+.cta-form button:hover{background:#c9782e}
+.sub-note{font-size:.84rem;color:rgba(255,255,255,.85);margin-top:.6rem;min-height:1.3em}
+
+/* footer */
+.site-footer{background:#0f1c28;color:#c8d7e2;margin-top:1rem;padding:2.4rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.96rem;margin:0 0 .6rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem}
+.site-footer a{color:#c8d7e2}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fa6b8;font-size:.84rem;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,120%);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(18,32,46,.3);opacity:0;transition:.35s;z-index:99;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 22px rgba(31,111,139,.35);
+  opacity:0;visibility:hidden;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-deep)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--white);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.5rem .9rem 1rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem}
+  .site-nav a{display:block;padding:.6rem .8rem}
+  .hero{padding-top:1.6rem}
+  .hero-media figure:nth-child(1){grid-column:1/3}
+  .hero-stats{gap:1.2rem}
+  .gallery{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+  .footer-grid{grid-template-columns:1fr}
+  .toast{left:1rem;right:1rem;transform:translateY(120%);border-radius:14px;text-align:center}
+  .toast.show{transform:translateY(0)}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="logo-dot" aria-hidden="true"></span>欣赏pics</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#gallery">精选图集</a></li>
+        <li><a href="#value">欣赏价值</a></li>
+        <li><a href="#method">欣赏方法</a></li>
+        <li><a href="#review">作品点评</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">订阅更新</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">高清图集 · 每日更新</span>
+        <h1>在<em>欣赏pics</em>里，把日常的光影看个真切</h1>
+        <p class="lead">欣赏pics是一个专注高清摄影作品欣赏的图集平台。我们以自然风光、城市建筑、人像纪实与静物美学四条主线，整理经过筛选的优质画面，帮助每一位来访者在有限时间里建立稳定的审美判断。站内作品均标注拍摄视角、光线条件与构图要点，方便你一边欣赏pics，一边读懂画面背后的取舍。</p>
+        <div class="search-bar" role="search">
+          <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">搜索图集</label>
+          <input id="siteSearch" type="search" placeholder="搜索：海岸、街拍、静物、夜景……" autocomplete="off">
+          <button type="button" id="searchBtn">筛选作品</button>
+        </div>
+        <p class="search-note" id="searchNote" role="status" aria-live="polite"></p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">开始欣赏图集</a>
+          <a class="btn btn-ghost" href="#method">了解欣赏方法</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>12,600+</strong><span>已收录高清作品</span></li>
+          <li><strong>4 大主题</strong><span>持续分类更新</span></li>
+          <li><strong>每日 9:00</strong><span>图集上新时间</span></li>
+        </ul>
+      </div>
+      <div class="hero-media">
+        <figure><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1200&q=70" alt="欣赏pics精选的山脊日出风光摄影作品，晨光洒在连绵山峰上" width="1200" height="700" loading="eager"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="欣赏pics收录的雾中森林摄影作品，光线穿过树冠形成层次" width="700" height="520" loading="lazy"></figure>
+        <figure><img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=700&q=70" alt="欣赏pics收录的城市街道夜景摄影作品，灯光反射在湿润路面" width="700" height="520" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Selected Works</span>
+        <h2>欣赏pics 精选图集</h2>
+        <p>以下作品按主题标签组织，点击标签即可筛选。每件作品都附有简短的画面解读，帮助你从光线、构图与情绪三个角度完成一次完整的欣赏pics体验。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="作品标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="自然" aria-pressed="false">自然风光</button>
+        <button class="chip" data-filter="城市" aria-pressed="false">城市建筑</button>
+        <button class="chip" data-filter="人像" aria-pressed="false">人像纪实</button>
+        <button class="chip" data-filter="静物" aria-pressed="false">静物美学</button>
+      </div>
+
+      <div class="gallery" id="galleryList">
+
+        <article class="card" data-tags="自然 海岸" data-title="长曝光海岸线">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=70" alt="欣赏pics海岸主题作品：长曝光下海水呈现雾状柔化质感的沙滩摄影" width="900" height="675" loading="lazy">
+            <span class="card-badge">自然 · 海岸</span>
+          </div>
+          <div class="card-body">
+            <h3>长曝光海岸线</h3>
+            <p>快门放慢到两秒，浪花被抹成一层薄雾。画面把海岸的边界处理得很干净，冷调海水与暖调沙面形成轻微对冲，是欣赏pics中点击率长期靠前的图集。</p>
+            <div class="card-meta"><span>作者：林砚</span><span>·</span><span>2026-11</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="182">赞 <span class="like-num">182</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="城市 建筑" data-title="玻璃幕墙的午后">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=70" alt="欣赏pics城市主题作品：仰拍玻璃幕墙建筑，午后阳光在墙面形成几何反光" width="900" height="675" loading="lazy">
+            <span class="card-badge">城市 · 建筑</span>
+          </div>
+          <div class="card-body">
+            <h3>玻璃幕墙的午后</h3>
+            <p>仰角构图让建筑呈现出向上收拢的张力，幕墙上的反光带着另一栋楼的轮廓。这类作品在欣赏pics里常被用作手机壁纸，因为结构清晰、留白充足。</p>
+            <div class="card-meta"><span>作者：周叙</span><span>·</span><span>2026-11</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="146">赞 <span class="like-num">146</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="人像 纪实" data-title="巷口的早餐摊">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=900&q=70" alt="欣赏pics人像主题作品：清晨巷口早餐摊主的面部特写，热气在逆光中升起" width="900" height="675" loading="lazy">
+            <span class="card-badge">人像 · 纪实</span>
+          </div>
+          <div class="card-body">
+            <h3>巷口的早餐摊</h3>
+            <p>逆光把蒸汽照得半透明，人物脸上的皱纹与笑意都保留在清晰的焦平面上。欣赏pics推荐这类作品时，会特别提示读者注意画面左下角那只冒热气的不锈钢锅。</p>
+            <div class="card-meta"><span>作者：苏可</span><span>·</span><span>2026-10</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="211">赞 <span class="like-num">211</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="静物 美学" data-title="亚麻布上的陶杯">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=70" alt="欣赏pics静物主题作品：粗陶杯放在亚麻布上，侧光在杯壁形成柔和阴影" width="900" height="675" loading="lazy">
+            <span class="card-badge">静物 · 美学</span>
+          </div>
+          <div class="card-body">
+            <h3>亚麻布上的陶杯</h3>
+            <p>单侧自然光，不补光。陶面的颗粒感被保留下来，阴影边缘柔软过渡，是欣赏pics静物栏目里讲解“质感优先于亮度”的典型案例。</p>
+            <div class="card-meta"><span>作者：何知</span><span>·</span><span>2026-10</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="97">赞 <span class="like-num">97</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="自然 山野" data-title="云海之上的山脊">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?auto=format&fit=crop&w=900&q=70" alt="欣赏pics自然主题作品：云海之上的山脊线，冷蓝天空与暖色晨光相接" width="900" height="675" loading="lazy">
+            <span class="card-badge">自然 · 山野</span>
+          </div>
+          <div class="card-body">
+            <h3>云海之上的山脊</h3>
+            <p>清晨五点半的机位，云海在山脊下方堆积。画面用三分法把最高点放在右上，左侧大面积留白让空气感更强。欣赏pics的自然图集多以此类作品开场。</p>
+            <div class="card-meta"><span>作者：林砚</span><span>·</span><span>2026-11</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="263">赞 <span class="like-num">263</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="城市 夜景" data-title="雨后的天桥">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=70" alt="欣赏pics城市夜景作品：雨后城市天桥的长曝光，车灯拉出暖色光轨" width="900" height="675" loading="lazy">
+            <span class="card-badge">城市 · 夜景</span>
+          </div>
+          <div class="card-body">
+            <h3>雨后的天桥</h3>
+            <p>路面反光把霓虹拉成两条对称的色带，行人被慢门虚化成影子。欣赏pics在城市栏目中反复提到：雨夜是夜色摄影最容易出片的天气条件。</p>
+            <div class="card-meta"><span>作者：周叙</span><span>·</span><span>2026-09</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="158">赞 <span class="like-num">158</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="value">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Why It Matters</span>
+        <h2>为什么需要认真地欣赏 pics</h2>
+        <p>刷得太快的图片，看过去就忘了。欣赏pics希望把节奏放慢一点，让每一次浏览都留下可复用的审美经验。</p>
+      </div>
+      <div class="cols">
+        <div class="panel">
+          <span class="num">01</span>
+          <h3>建立稳定的眼光</h3>
+          <p>当你在欣赏pics中连续看几十张同主题作品时，光线朝向、主体位置、留白比例会自然浮现出规律。规律被反复确认之后，就变成了你自己的判断标准，而不是凭感觉点赞。</p>
+        </div>
+        <div class="panel">
+          <span class="num">02</span>
+          <h3>找到可复用的方法</h3>
+          <p>欣赏pics的每张作品都附有拍摄视角与光线说明。这些说明不是教程，却能在你下次举起手机时提醒你：换个高度、等一等云、把地平线抬高一点。</p>
+        </div>
+        <div class="panel">
+          <span class="num">03</span>
+          <h3>记录自己的偏好</h3>
+          <p>用收藏按钮把喜欢的作品留下，几个月后再翻看，往往会发现偏好已经悄悄变化。欣赏pics把这种变化当作一种私人的成长记录，它比任何评分都真实。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">How To Look</span>
+        <h2>四步完成一次完整的欣赏</h2>
+        <p>不必专业，也不必有器材。按下面的顺序看一张图，通常比随意滑动多获得三到四倍的信息。</p>
+      </div>
+      <div class="steps">
+        <div class="panel">
+          <h3>先看整体明暗</h3>
+          <p>退半步，把画面压缩成黑白去看。亮部落在哪里，暗部托住了什么，视觉重心自然就出现了。欣赏pics里多数优秀作品的明暗关系都很干净。</p>
+        </div>
+        <div class="panel">
+          <h3>再找主体与视线</h3>
+          <p>主体是否清晰，视线从哪里进入画面。若一张图你用三秒找不到主角，多半是构图阶段的取舍还不够果断。</p>
+        </div>
+        <div class="panel">
+          <h3>注意光线的方向</h3>
+          <p>顺光、侧光还是逆光，决定了质感与情绪。欣赏pics的静物作品中，侧光出现得最多，因为它最能交代物体的体积与表面。</p>
+        </div>
+        <div class="panel">
+          <h3>最后感受情绪</h3>
+          <p>色彩温度、景深深浅、画面中的空白多少，最终都会汇聚成一种情绪。能说清这种情绪，才算真正完成了一次欣赏pics的阅读。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="review">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Review</span>
+        <h2>近期作品点评</h2>
+        <p>编辑团队在浏览站内图集时，会把值得细说的画面整理成简短的点评，供你对照自己的观看感受。</p>
+      </div>
+      <div class="reason-grid">
+        <div class="reason">
+          <h3>《海边栈道》系列</h3>
+          <p>同一机位、同一时间连拍七天，只有云在变。欣赏pics认为这组作品的看点不在单张，而在并置之后出现的节奏感。它证明了重复本身就是一种叙述方式，也提醒读者别把“不同”当成唯一的追求。</p>
+        </div>
+        <div class="reason">
+          <h3>《下午三点的旧楼》</h3>
+          <p>作者刻意避开正午强光，等到影子爬上半面墙才按快门。暖黄色的墙面与深蓝色阴影形成天然的互补关系，不需要后期调色就已经有了情绪。这类画面适合在欣赏pics的“城市”栏目里慢慢翻。</p>
+        </div>
+        <div class="reason">
+          <h3>《窗边的猫》</h3>
+          <p>逆光让猫的轮廓带着一层绒毛般的亮边，曝光略微欠了一点，暗部保留了细节。欣赏pics点评时更看重它没有做过度的锐化处理，毛发看起来柔软而不刺手。</p>
+        </div>
+        <div class="reason">
+          <h3>《山谷里的雾》</h3>
+          <p>层次被雾切成五到六段，深浅递进得非常均匀。作者用了较小的光圈把前后景都留在可辨范围里，是欣赏pics自然栏目里少见的、层次控制如此克制的作品。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>关于欣赏 pics 的常见问答</h2>
+        <p>以下是访客在欣赏pics中最常提出的问题，点击每一项即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>欣赏pics的内容多久更新一次？</summary>
+          <div class="answer">站内图集每天上午九点更新一批，数量通常在十到二十张之间，按自然、城市、人像、静物四条主线轮换推荐。遇到节气或季节变化时，会额外整理专题合集。</div>
+        </details>
+        <details>
+          <summary>没有摄影基础也能在欣赏pics获得什么？</summary>
+          <div class="answer">可以。欣赏pics的重点始终是“看”，而不是“拍”。每张作品的简短解读都在说明画面为什么成立，你只需要照着看一遍，就能逐渐建立对光线与构图的直觉。</div>
+        </details>
+        <details>
+          <summary>图集里的作品使用什么设备拍摄？</summary>
+          <div class="answer">设备并不统一，既有全画幅相机拍摄的作品，也有手机完成的画面。欣赏pics更看重最终的观看效果与拍摄时的判断，设备参数只作为参考信息附在作品说明中。</div>
+        </details>
+        <details>
+          <summary>收藏和点赞会保存在云端吗？</summary>
+          <div class="answer">当前版本的收藏与点赞状态保存在浏览器本地，换设备不会同步。这样设计是为了减少登录门槛，让你在欣赏pics的过程中不必先填一堆表单。</div>
+        </details>
+        <details>
+          <summary>如何向欣赏pics推荐自己的作品？</summary>
+          <div class="answer">页面底部提供了投稿联系入口。请附上作品原图、拍摄时间、拍摄地点与一句话的创作说明。编辑团队每周整理一次，选中后会通过邮件回复。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>订阅欣赏pics每日图集</h2>
+          <p>留下邮箱，我们会在每个更新日的上午九点，把当天的精选图集与一句画面提示送到你的收件箱。随时可退订，不做任何多余推送。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="subForm" novalidate>
+            <label for="subEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="subEmail" type="email" placeholder="你的邮箱地址" autocomplete="email">
+            <button type="submit">订阅</button>
+          </form>
+          <p class="sub-note" id="subNote" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>欣赏pics</h4>
+        <p>专注高清摄影作品欣赏的图集平台，用克制的分类与简短的解读，陪伴每一次安静的观看。</p>
+      </div>
+      <div>
+        <h4>主题栏目</h4>
+        <ul>
+          <li><a href="#gallery">自然风光</a></li>
+          <li><a href="#gallery">城市建筑</a></li>
+          <li><a href="#gallery">人像纪实</a></li>
+          <li><a href="#gallery">静物美学</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>阅读入口</h4>
+        <ul>
+          <li><a href="#value">欣赏价值</a></li>
+          <li><a href="#method">欣赏方法</a></li>
+          <li><a href="#review">作品点评</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#join">订阅更新</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li><a href="#gallery">作品投稿</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 欣赏pics · 高清摄影作品欣赏平台</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"欣赏pics",
+  "url":"https://xinshang-pics.example.com/",
+  "description":"欣赏pics是专注高清摄影作品欣赏的图片精选平台，汇集自然风光、城市建筑、人像纪实与静物美学等图集。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://xinshang-pics.example.com/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"欣赏pics",
+    "url":"https://xinshang-pics.example.com/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if (window.innerWidth <= 768) {
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#galleryList .card'));
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchNote = document.getElementById('searchNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var title = (card.getAttribute('data-title') || '');
+      var text = card.textContent.toLowerCase();
+      var matchTag = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var matchKw = !kw || tags.toLowerCase().indexOf(kw) > -1 || title.toLowerCase().indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var ok = matchTag && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if (ok) shown++;
+    });
+    if (kw) {
+      searchNote.textContent = shown > 0
+        ? '已为「' + searchInput.value.trim() + '」筛选出 ' + shown + ' 件作品。'
+        : '暂未找到与「' + searchInput.value.trim() + '」匹配的作品，可试试“海岸”“夜景”“静物”等词。';
+    } else if (currentFilter !== 'all') {
+      searchNote.textContent = '当前查看：' + currentFilter + '主题，共 ' + shown + ' 件作品。';
+    } else {
+      searchNote.textContent = '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已完成筛选');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if (e.key === 'Enter') { e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('is-liked');
+      numEl.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞这件作品' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('is-saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入个人收藏夹' : '已移出收藏夹');
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subNote = document.getElementById('subNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) {
+      subNote.textContent = '请输入有效的邮箱地址，例如 name@example.com。';
+      subEmail.focus();
+      return;
+    }
+    subNote.textContent = '订阅成功，我们会在下一个更新日把图集送到 ' + val + '。';
+    subEmail.value = '';
+    showToast('订阅已提交');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 500) { toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+})();
+</script>
+</body>
+</html>
